@@ -4,11 +4,11 @@
 | ------------- | ------------- |
 
 ### About Myself
-I'm an international student (from Nepal🇳🇵) currently residing and based in Jackson, MS. I have been attending the University of Mississippi Medical Center (UMMC) since 2023 for my pursuit of Masters and PhD. in Biostatistics and Data Science. I completed my Master's degree in May 2025 and I have been continuing my PhD since then. Before that, I graduated with Bachelor's in Informatics and a minor in Data Science from the Texas Woman's University (Denton, TX) in May 2022. I am a graduate research assistant at the Dept. of Biostatistics and Data Science at UMMC's School of Population Health. I also work as a biostatistican and data scientist at the UMMC Center for Telehealth and Emerging Technologies which is a research wing division of my university, where I mostly conduct and aid in **Medical Research and Projects** ongoing in different areas of Mississippi.
+I'm a Data Scientist by education, training, and experience. Currently, I work for the Center of Telehealth and Emerging Technologies, a part of the University of Mississippi Medical Center's (UMMC) research wing and the state of Mississippi's only telehealth and research facility. I'm also a 3rd-year PhD scholar at the same university, pursuing a doctoral degree in Biostatistics and Data Science, a journey I have extended since I first embarked on it in 2023, when I came to pursue a master's degree in the same domain. Prior to this, I graduated with a Bachelor's in Informatics and a minor in Data Science from Texas Woman's University (Denton, TX) in May 2022. I am actively writing my dissertation on the area of multimodal machine learning and hope to graduate by the summer of 2028. In the meantime, I contribute my best efforts to get involved in the leading **Medical Research and Projects** ongoing in different areas of Mississippi.
 
-My primary areas of interest include **Machine Learning, Deep Learning, LLMs/AI, Statistical Analysis, Data Analytics, Predictive Modeling,, Data Visualization and Storytelling in Bio-Medical Field.** I like to describe myself as an aspiring data science scholar with an intermediate level of knowledge, experience, and expertise. 
+My primary areas of interest include **Machine Learning, Deep Learning, LLMs/AI, Statistical Analysis, Data Analytics, Predictive Modeling, Data Visualization, and Storytelling **. I like to describe myself as an aspiring data science scholar with an intermediate level of knowledge, experience, and expertise. 
 
-I aspire to learn and achieve pragmatic experiences within my areas of interest and I'm actively looking for opportunities that align with those areas.
+I aspire to learn and achieve more and gain broader, more practical experience, and I'm actively looking for opportunities that will help me get there.
 #### In addition to this, I'm also 
 • A Cinephile 🎬 • Traveller ✈️ • Casual Gamer 🎮 • Adventurer 🏞️
 
