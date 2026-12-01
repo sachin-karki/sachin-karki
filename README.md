@@ -1,5 +1,7 @@
 <h1 align="center"> <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> Hello There, I'm Sachin </h1>
 
+<a href="https://github.com/sachin-karki/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sachin-karki&langs_count=11&layout=compact&hide=scss,nix"/></a> |
+
 | ------------- | ------------- |
 
 ### About Myself
