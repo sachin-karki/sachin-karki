@@ -1,8 +1,8 @@
 <h1 align="center"> <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> Hello There, I'm Sachin </h1>
 
-Quick Stats:
+### Quick Stats:
 
-<a href="https://github.com/sachin-karki/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sachin-karki&langs_count=11&layout=compact&hide=scss,nix"/></a> |
+<a href="https://github.com/sachin-karki/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sachin-karki&langs_count=11&layout=compact&hide=scss,nix"/></a>
 
 ### About Myself
 I'm a Data Scientist by education, training, and experience. Currently, I work for the Center of Telehealth and Emerging Technologies, a part of the University of Mississippi Medical Center's (UMMC) research wing and the state of Mississippi's only telehealth and research facility. I'm also a 3rd-year PhD scholar at the same university, pursuing a doctoral degree in Biostatistics and Data Science, a journey I have extended since I first embarked on it in 2023, when I came to pursue a master's degree in the same domain. Prior to this, I graduated with a Bachelor's in Informatics and a minor in Data Science from Texas Woman's University (Denton, TX) in May 2022. I am actively writing my dissertation on the area of multimodal machine learning and hope to graduate by the summer of 2028. In the meantime, I contribute my best efforts to get involved in the leading **Medical Research and Projects** ongoing in different areas of Mississippi.
