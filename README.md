@@ -17,6 +17,7 @@ I describe myself as an aspiring data science scholar with an intermediate level
 
 #### Familiar with:
 <img height=50 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/> <img height=50 src="https://www.vectorlogo.zone/logos/r-project/r-project-icon.svg" />
+
 <img height=50 src="https://www.vectorlogo.zone/logos/sas/sas-ar21.svg"/>
 <img height=50 src="https://www.vectorlogo.zone/logos/mysql/mysql-ar21.svg" /> 
 <img height=40 src="https://www.stata.com/includes/images/stata-logo-blue.svg" />
