@@ -22,8 +22,7 @@ I describe myself as an aspiring data science scholar with an intermediate level
 <img height=40 src="https://www.stata.com/includes/images/stata-logo-blue.svg" />
 
 #### Familiar with:
-<img height=49 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-<img height=50 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/perl/perl-original.svg" />
+<img height=49 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/> <img height=50 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/perl/perl-original.svg" />
 <img height=50 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
 <img height=50 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
 <img height=40 src="https://p5js.org/assets/img/p5js.svg" />
